@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d"><title id="t">Sewer lateral diagram</title><desc id="d">A house drain runs under the yard past a cleanout to the city sewer main under the street.</desc>
+<rect width="1200" height="675" fill="#F7F1E3"/><rect y="300" width="1200" height="375" fill="#E9DCC0"/><path d="M0 300h1200" stroke="#7A8B6F" stroke-width="10"/>
+<path d="M120 300V150l150-95 150 95v150" fill="#FFFDF7" stroke="#1F4A37" stroke-width="6" stroke-linejoin="round"/><rect x="235" y="215" width="70" height="85" fill="#E4EDE3" stroke="#1F4A37" stroke-width="5"/>
+<path d="M300 330 C 380 345, 640 380, 900 420" fill="none" stroke="#1F4A37" stroke-width="26" stroke-linecap="round"/>
+<path d="M300 330 C 380 345, 640 380, 900 420" fill="none" stroke="#B45309" stroke-width="6" stroke-dasharray="14 18" stroke-linecap="round"/>
+<path d="M560 300v70" stroke="#1F4A37" stroke-width="18" stroke-linecap="round"/><circle cx="560" cy="296" r="18" fill="#FFFDF7" stroke="#1F4A37" stroke-width="5"/>
+<rect x="860" y="400" width="340" height="60" rx="30" fill="#5B6A60"/><path d="M820 300h380" stroke="#24302A" stroke-width="14"/>
+<path d="M455 362c10 18 2 34-12 40m60-30c10 18 2 34-12 40" fill="none" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+<g font-family="Georgia,serif" font-size="30" fill="#24302A"><text x="140" y="370">House drain</text><text x="590" y="270">Yard cleanout</text><text x="430" y="470">Common crack and root points</text><text x="900" y="510">City sewer main</text><text x="900" y="285">Street</text></g></svg>

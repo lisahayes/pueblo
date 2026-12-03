@@ -1,0 +1,11 @@
+# Renamed pages (real legacy URLs) -> new canonical URLs
+/locations/eastwood-heights /locations/eastwood/ 301
+/locations/eastwood-heights/ /locations/eastwood/ 301
+/locations/regency-park /locations/regency/ 301
+/locations/regency-park/ /locations/regency/ 301
+/locations/sunset-park /locations/sunset/ 301
+/locations/sunset-park/ /locations/sunset/ 301
+/locations/university-park-pueblo /locations/university/ 301
+/locations/university-park-pueblo/ /locations/university/ 301
+/blog/pueblo-water-hardness-180-mg-l-what-means-copper-pipes /blog/pueblo-water-hardness-copper-pipes/ 301
+/blog/pueblo-water-hardness-180-mg-l-what-means-copper-pipes/ /blog/pueblo-water-hardness-copper-pipes/ 301
